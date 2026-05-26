@@ -61,7 +61,7 @@ export default function ScreenplayPanel({
               <Copy size={11} />
             </button>
           </div>
-          
+
           <pre className="whitespace-pre-wrap font-mono text-zinc-300 break-words leading-relaxed select-text tracking-wide pt-2">
             {currentScene.screenplayText}
           </pre>
@@ -98,17 +98,18 @@ export default function ScreenplayPanel({
               const ix = ind;
               const isSelected = ix === activeSceneIndex;
               const isRendering = renderingSceneIds.includes(scene.id);
+              console.log("IMAGE URL =>", scene.imageUrl);
               return (
                 <div key={scene.id} className="relative group/cell">
                   {/* Miniature frame button */}
                   <button
                     onClick={() => onSelectScene(ix)}
-                    className={`relative w-full aspect-[16/9] rounded overflow-hidden bg-zinc-900 text-left transition-all duration-300 border ${
-                      isSelected
+                    className={`relative w-full aspect-[16/9] rounded overflow-hidden bg-zinc-900 text-left transition-all duration-300 border ${isSelected
                         ? "ring-2 ring-amber-500 border-transparent shadow shadow-amber-500/20"
                         : "border-zinc-800 hover:border-zinc-600"
-                    }`}
+                      }`}
                   >
+
                     <img
                       src={scene.imageUrl}
                       alt={scene.title}
@@ -139,7 +140,7 @@ export default function ScreenplayPanel({
               );
             })}
           </div>
-          
+
           {/* Small guide text for creators */}
           <div className="flex items-center gap-1.5 mt-1 text-[9px] text-zinc-600 font-mono">
             <Sparkles size={8} />
