@@ -19,6 +19,12 @@ Cinematic Scene Director is an AI-powered web application that generates profess
 - TypeScript support
 
 ---
+## 🚀 Live Demo
+
+**Deployed URL:** https://cinematic-scene-director-9lw2dzzdy-reak-projects-projects.vercel.app/
+
+> **Note:** This deployment is intended for UI demonstration purposes only. Certain advanced features may be unavailable without the required API keys.
+
 
 ## 🛠 Tech Stack
 
@@ -66,7 +72,7 @@ Cinematic-Scene-Director/
 ### Clone Repository
 
 ```bash
-git clone <your-repo-url>
+git clone https://github.com/reak-projects/Cinematic-Scene-Director
 cd Cinematic-Scene-Director
 ```
 
