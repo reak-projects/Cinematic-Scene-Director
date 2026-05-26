@@ -1,0 +1,6 @@
+{
+  "name": "Cinematic Scene Director",
+  "description": "An interactive cinematic storyboard player and screenplay builder recreating coding hands, eye reflections, and digital screen explosions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
